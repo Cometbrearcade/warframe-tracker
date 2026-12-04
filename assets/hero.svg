@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Void Ledger artwork">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d0a12"/><stop offset="1" stop-color="#1a181f"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#fbbf24"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#fb7185" stop-opacity=".34"/>
+    <stop offset=".55" stop-color="#fbbf24" stop-opacity=".10"/>
+    <stop offset="1" stop-color="#fb7185" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1c1920" stop-opacity="0"/>
+    <stop offset="1" stop-color="#1c1920" stop-opacity=".72"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect x="0" y="0" width="1200" height="630" fill="url(#glow)" opacity=".55"/>
+<ellipse cx="870" cy="300" rx="190" ry="87" fill="none" stroke="#fb7185" stroke-opacity="0.30" stroke-width="1.2"/><ellipse cx="870" cy="300" rx="250" ry="115" fill="none" stroke="#fb7185" stroke-opacity="0.26" stroke-width="1.2"/><ellipse cx="870" cy="300" rx="310" ry="143" fill="none" stroke="#fb7185" stroke-opacity="0.21" stroke-width="1.2"/><ellipse cx="870" cy="300" rx="370" ry="170" fill="none" stroke="#fb7185" stroke-opacity="0.16" stroke-width="1.2"/><ellipse cx="870" cy="300" rx="430" ry="198" fill="none" stroke="#fb7185" stroke-opacity="0.12" stroke-width="1.2"/><circle cx="690" cy="214" r="3" fill="#fb7185" opacity=".8"/><circle cx="1010" cy="178" r="2.2" fill="#fbbf24" opacity=".8"/><circle cx="940" cy="402" r="3.4" fill="#fb7185" opacity=".8"/><circle cx="1110" cy="338" r="2" fill="#fbbf24" opacity=".8"/><circle cx="800" cy="438" r="2.4" fill="#fb7185" opacity=".8"/><circle cx="870" cy="300" r="86" fill="url(#glow)"/><circle cx="870" cy="300" r="34" fill="#fb7185" fill-opacity=".14" stroke="#fb7185" stroke-opacity=".55"/>
+<rect x="48" y="44" width="1104" height="542" rx="18" fill="none" stroke="#3a373e" stroke-opacity=".8"/>
+<line x1="48" y1="112" x2="1152" y2="112" stroke="#3a373e" stroke-opacity=".75"/>
+<circle cx="78" cy="78" r="4" fill="#fb7185"/>
+<text x="96" y="83" fill="#b7abc2" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="2.4">COMPANION</text>
+<text x="1090" y="83" text-anchor="end" fill="#b7abc2" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">1.0.0</text>
+<text x="78" y="322" fill="#f5eef8" fill-opacity=".10" font-family="Segoe UI, Arial, sans-serif" font-size="230" font-weight="800" letter-spacing="-10">VL</text>
+<text x="82" y="414" fill="#f5eef8" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-1.6">Void Ledger</text>
+<text x="84" y="452" fill="#b7abc2" font-family="Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="1.4">Offline ledger for relic runs and Prime parts.</text>
+<rect x="82" y="492" width="148" height="5" rx="2.5" fill="url(#bar)"/>
+<text x="82" y="540" fill="#b7abc2" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2.2">WINDOWS 10 / 11</text>
+<text x="1090" y="540" text-anchor="end" fill="#b7abc2" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2.2">OFFLINE USE</text>
+<rect x="0" y="548" width="1200" height="82" fill="url(#fade)"/>
+</svg>

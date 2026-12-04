@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="layout-rail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warframe Tracker: Offline Relic &amp; Prime Ledger</title>
+  <meta name="description" content="Use this Warframe tracker offline to log relic runs, Prime parts and farming plans. A clear ledger for solo and single-player sessions, no online account">
+  <meta name="keywords" content="warframe tracker, offline warframe tracker, warframe relic tracker, prime part tracker, warframe farming planner, warframe resource planner, warframe reward rotation tracker">
+  <meta name="author" content="Void Ledger">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0d0a12">
+  <link rel="canonical" href="https://cometbrearcade.github.io/warframe-tracker/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Void Ledger">
+  <meta property="og:title" content="Warframe Tracker: Offline Relic &amp; Prime Ledger">
+  <meta property="og:description" content="Use this Warframe tracker offline to log relic runs, Prime parts and farming plans. A clear ledger for solo and single-player sessions, no online account">
+  <meta property="og:url" content="https://cometbrearcade.github.io/warframe-tracker/">
+  <meta property="og:image" content="https://cometbrearcade.github.io/warframe-tracker/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Warframe Tracker: Offline Relic &amp; Prime Ledger">
+  <meta name="twitter:description" content="Use this Warframe tracker offline to log relic runs, Prime parts and farming plans. A clear ledger for solo and single-player sessions, no online account">
+  <meta name="twitter:image" content="https://cometbrearcade.github.io/warframe-tracker/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra%2BPetch:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Void Ledger", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "Use this Warframe tracker offline to log relic runs, Prime parts and farming plans. A clear ledger for solo and single-player sessions, no online account", "url": "https://cometbrearcade.github.io/warframe-tracker/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Relic database", "Prime part tracking", "Farming calculator", "Resource planner", "Reward rotation tracker", "Progress snapshots"]}</script>
+</head>
+<body class="layout-rail">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#"><span class="brand-mark">VL</span>Void Ledger</a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#safety">Fair use</a>
+        <a href="#how">Steps</a>
+        <a href="#faq">Questions</a>
+        <a href="#features">Features</a>
+      </nav>
+      <a class="btn primary" href="#download">Open download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Companion for Windows · local only</p>
+        <h1>Void Ledger, an offline Warframe tracker</h1>
+        <p class="tagline">Log relic runs, Prime parts and farming plans in one calm desktop ledger.</p>
+        <p class="lede">Void Ledger is an offline Warframe tracker built for players who plan relic runs and Prime parts away from the game. It keeps your farming plans, resource targets and rotation notes in one readable ledger on your own PC.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#download">Get it</a>
+          <a class="btn ghost" href="#features">Browse features</a>
+        </div>
+        <ul class="chips"><li>Offline by design</li>
+<li>Relic-first</li>
+<li>Prime part ledger</li>
+<li>Local snapshots</li></ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/hero.svg" width="1200" height="630" alt="Void Ledger – interface and feature overview">
+        <figcaption><span>Offline ledger for relic runs and Prime parts.</span><span>Version 1.0.0</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap download" id="download" aria-labelledby="download-title">
+      <div class="dl-copy">
+        <p class="eyebrow"><span class="dot"></span>Package</p>
+        <h2 id="download-title">Your copy of Void Ledger</h2>
+        <p>Get the current Void Ledger build for Windows and keep it on your own PC. No account is needed, and the ledger stays available offline whenever you plan a session. No separate installer step for the 1.0.0 build.</p>
+        <dl class="facts">
+          <div><dt>Build</dt><dd>1.0.0</dd></div>
+          <div><dt>Runs on</dt><dd>Windows 10 and 11, 64-bit</dd></div>
+          <div><dt>Scope</dt><dd>Offline, single-player</dd></div>
+          <div><dt>Stream</dt><dd>Current</dd></div>
+        </dl>
+        <p class="fine">Run as administrator on the first launch so the app can create its settings folder. Keep the build in a writable directory and close overlays before starting the game. Windows 10 or Windows 11 on a desktop or laptop PC.</p>
+      </div>
+      <div class="dl-card">
+        <div class="pw-row">
+          <span class="pw-label">Password (unpack)</span>
+          <code id="pw">github</code>
+          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Duplicate</button>
+        </div>
+        <div class="progress" id="dlProg" hidden>
+          <div class="bar"><i id="dlFill"></i></div>
+          <span id="dlPct" aria-live="polite">0%</span>
+        </div>
+        <button class="dl-btn" id="dlBtn" type="button">
+          <span class="dl-label">Get it</span>
+          <span class="size">v1.0.0</span>
+        </button>
+        <p class="dl-note">Single archive, no installer bundle. Browsers sometimes hide the keep button behind a warning.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="safety" aria-labelledby="safety-title">
+      <div class="safety">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Fair use</p>
+          <h2 id="safety-title">Honest constraints</h2>
+          <p class="note">It expects a local, single-player session and nothing else.</p>
+        </div>
+        <ul>
+          <li>Built for offline and single-player planning; it does not connect to the game or its servers.</li>
+          <li>Use it as a personal notebook for your own runs and targets, not as an in-game advantage.</li>
+          <li>No promises about anti-helper systems; always follow the game&#x27;s terms and fair-play rules.</li>
+          <li>Your progress stays on your machine, so keep your own backups of important notes.</li>
+          <li>The tool is a companion ledger, not an official product or an endorsement by any game.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">Quick start flow</h2>
+        <p>Three short actions and the panel is ready for the session.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>Add your targets</h3>
+          <p>List the Prime parts and resources you are working toward. The ledger turns each goal into a trackable entry with quantities and notes.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>Plan the run</h3>
+          <p>Use relic filters and the farming calculator to pick a focused session. Note expected rotations so you know when to re-check your targets.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>Log and review</h3>
+          <p>Record drops after each session and capture a snapshot. Comparing snapshots shows real progress and where the next run should go.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Short answers to usual questions</h2>
+        <p>Installation, updates and the limits, answered without marketing.</p>
+      </div>
+      <div class="faq-grid">
+        <details class="reveal">
+          <summary>Is Void Ledger an official Warframe tool?</summary>
+          <p>No. Void Ledger is an independent offline companion for planning and logging. It is not affiliated with or endorsed by the game&#x27;s developer or publisher.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does it need an internet connection?</summary>
+          <p>No. The ledger works offline on your Windows PC. You can plan relic runs and update Prime part progress without signing in to any service.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can it track every relic and Prime part?</summary>
+          <p>The relic database and Prime part list cover the common items included in the build. You can add notes for anything else and adjust your own targets.</p>
+        </details>
+        <details class="reveal">
+          <summary>How does the farming calculator work?</summary>
+          <p>You enter a target part and an expected drop chance from your own notes. The calculator estimates how many runs may be needed and updates as you change the numbers.</p>
+        </details>
+        <details class="reveal">
+          <summary>What are progress snapshots for?</summary>
+          <p>A snapshot saves your current relic and Prime status with a date. Comparing two snapshots shows what changed after a farming session or a longer break.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does it change the game or interact with it?</summary>
+          <p>No. It only stores your own plans and results on your computer. The game is not modified, and the ledger does not read game memory or network traffic.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <h2 id="features-title">What you can do with it</h2>
+        <p>One panel, six jobs, no hidden tiers or upsell screens.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature reveal" data-feature="01">
+          <span class="num">01</span>
+          <h3>Relic database</h3>
+          <p>Browse a structured relic list and note the drops you still need. Filter by era and refinement so each run has a clear purpose before you load in.</p>
+        </article>
+        <article class="feature reveal" data-feature="02">
+          <span class="num">02</span>
+          <h3>Prime part tracking</h3>
+          <p>Mark Prime components as owned, missing or in progress. The ledger keeps quantities and set status together so you can see what a blueprint still needs.</p>
+        </article>
+        <article class="feature reveal" data-feature="03">
+          <span class="num">03</span>
+          <h3>Farming calculator</h3>
+          <p>Turn drop chances into run estimates for a target part. Adjust the number of runs and see how the expected effort changes across a farming session.</p>
+        </article>
+        <article class="feature reveal" data-feature="04">
+          <span class="num">04</span>
+          <h3>Resource planner</h3>
+          <p>Set target amounts for common resources and track gathering progress. Simple counters help you decide when a build is ready without opening a spreadsheet.</p>
+        </article>
+        <article class="feature reveal" data-feature="05">
+          <span class="num">05</span>
+          <h3>Reward rotation tracker</h3>
+          <p>Record rotation results from endless missions and review your notes later. Identify which rotation gave useful drops and plan the next session accordingly.</p>
+        </article>
+        <article class="feature reveal" data-feature="06">
+          <span class="num">06</span>
+          <h3>Progress snapshots</h3>
+          <p>Capture a dated picture of your relic and Prime progress. Compare snapshots to see how a weekend of runs changed your collection.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><span class="brand-mark">VL</span>Void Ledger</div>
+          <p style="margin-top:10px;max-width:44ch">Offline ledger for relic runs and Prime parts.. Built and maintained separately from the games it supports.</p>
+        </div>
+        <div class="foot-meta">
+          Version 1.0.0 · 2026<br>
+          MIT License · No telemetry
+        </div>
+      </div>
+      <p class="keywords">Findability: warframe tracker, offline warframe tracker, warframe relic tracker, prime part tracker, warframe farming planner, warframe resource planner, warframe reward rotation tracker, warframe, offline-tool, relic-tracker, prime-parts, farming-planner, resource-planner, reward-rotations, progress-snapshots</p>
+      <p style="margin-top:14px;font-size:.74rem">Void Ledger is not affiliated with, endorsed by, or sponsored by any game publisher. Game names and trademarks belong to their respective owners.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
